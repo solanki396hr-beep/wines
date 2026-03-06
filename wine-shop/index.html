@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Wine Shop</title>
+    <link rel="stylesheet" href="index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="particle-container"></div>
+
+    <header class="navbar">
+        <div class="logo">Aura <span>Wines</span></div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#featured-wines">Collection</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><button class="btn-outline">Sign In</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Experience Wine <br><span>Beyond Gravity</span></h1>
+                <p class="hero-subtitle">Discover our exclusive collection of weightless, ethereal blends meticulously
+                    crafted for the modern palate.</p>
+                <button class="btn-primary">Shop Now</button>
+            </div>
+            <div class="hero-visual-wrapper">
+                <div class="hero-visual">
+                    <!-- Floating wine bottle placeholder (using CSS glassmorphism) -->
+                    <div class="floating-bottle main-bottle">
+                        <div class="bottle-neck"></div>
+                        <div class="bottle-body">
+                            <div class="bottle-label">
+                                <h3>Aura</h3>
+                                <p>Reserve 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Additional floating decorative elements could go here -->
+                    <div class="floating-ring"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured-wines">
+            <h2 class="section-title">Signature Collection</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <!-- CSS bottle replica for cards -->
+                        <div class="card-bottle">
+                            <div class="card-bottle-neck"></div>
+                            <div class="card-bottle-body">
+                                <div class="card-label">Noir</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Noir Exclusif</h3>
+                        <div class="rating">★★★★★ <span class="review-count">(128)</span></div>
+                        <p class="price">$245.00</p>
+                        <button class="btn-outline">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <div class="card-bottle bottle-gold">
+                            <div class="card-bottle-neck"></div>
+                            <div class="card-bottle-body">
+                                <div class="card-label">Blanc</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Aether Blanc</h3>
+                        <div class="rating">★★★★☆ <span class="review-count">(94)</span></div>
+                        <p class="price">$180.00</p>
+                        <button class="btn-outline">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <div class="card-bottle bottle-rose">
+                            <div class="card-bottle-neck"></div>
+                            <div class="card-bottle-body">
+                                <div class="card-label">Rosé</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cosmic Rosé</h3>
+                        <div class="rating">★★★★★ <span class="review-count">(215)</span></div>
+                        <p class="price">$210.00</p>
+                        <button class="btn-outline">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="about-content">
+                <h2 class="section-title">The Art of <br><span>Weightless Wine</span></h2>
+                <p>Born from a desire to elevate the tasting experience, Aura Wines merges centuries-old viticulture
+                    with modern sensory design. Each bottle is a testament to gravity-defying flavor profiles, crafted
+                    in high-altitude vineyards where the air is thin and the essence is profoundly concentrated.</p>
+                <button class="btn-outline mt-4">Discover Our Vineyards</button>
+            </div>
+            <div class="about-visual">
+                <div class="floating-element grape-group-1">
+                    <div class="grape"></div>
+                    <div class="grape g2"></div>
+                    <div class="grape g3"></div>
+                </div>
+                <div class="floating-element leaf leaf-1"></div>
+                <div class="floating-element leaf leaf-2"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
